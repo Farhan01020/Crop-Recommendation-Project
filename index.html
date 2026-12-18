@@ -1,0 +1,26 @@
+<!DOCTYPE html>                                   <!-- HTML5 page -->
+<html lang="en">                                  <!-- page starts -->
+<head>                                            <!-- settings -->
+<meta charset="utf-8">                            <!-- all characters -->
+<meta name="viewport" content="width=device-width, initial-scale=1"> <!-- fits phones -->
+<title>Khet: Crop Recommender</title>             <!-- tab name -->
+<link rel="stylesheet" href="style.css">                 <!-- the look of the page -->
+</head>                                           <!-- settings end -->
+<body><main>                                      <!-- visible page -->
+<h1>Khet</h1>                                     <!-- name -->
+<p>Move the sliders to match your field. A Gaussian Naive Bayes model ranks the crops that fit best.</p> <!-- intro -->
+<div class="panel"><div class="grid" id="sliders"></div> <!-- sliders go here -->
+<h2 id="best"></h2><div id="top3"></div></div>    <!-- answer goes here -->
+<h2>Compare crops</h2>                            <!-- data section -->
+<label>Average <select id="pick"></select></label> <!-- choose a measure -->
+<div id="chart"></div>                            <!-- bar chart goes here -->
+<h2>About the data</h2>                           <!-- dataset section -->
+<p>Crop Recommendation Dataset: 2,200 rows, 22 crops, 100 rows each. Each row has soil nitrogen (N), phosphorus (P), potassium (K), temperature, humidity, soil pH, rainfall and the suitable crop.</p> <!-- description -->
+<p id="acc"></p>                                  <!-- accuracy goes here -->
+<p>This is a study project. Check with a local agriculture officer before planting.</p> <!-- caution -->
+</main>                                           <!-- column ends -->
+<script src="data.js"></script>                    <!-- the dataset -->
+<script src="model.js"></script>                   <!-- the machine learning model -->
+<script src="app.js"></script>                     <!-- sliders, chart and page updates -->
+</body>                                           <!-- page content ends -->
+</html>                                           <!-- page ends -->

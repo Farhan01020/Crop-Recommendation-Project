@@ -1,0 +1,13 @@
+/* Khet: the look of the page (colours, layout, chart bars) */
+:root{--bg:#eef3e6;--ink:#1f2a1c;--card:#fff;--leaf:#2f6b3a;--sun:#e3a21a} /* colours */
+@media(prefers-color-scheme:dark){:root{--bg:#151c14;--ink:#e8eede;--card:#202a1e;--leaf:#7fbf7a}} /* dark mode colours */
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif} /* base text */
+main{max-width:880px;margin:auto;padding:24px}    /* centred column */
+h1{font:700 2.8rem/1.1 Georgia,serif;margin:0;color:var(--leaf)} /* big title */
+h2{font-family:Georgia,serif;margin-top:40px}     /* section titles */
+.panel{background:var(--card);border-radius:14px;padding:20px;border-top:6px solid var(--sun)} /* input box */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px} /* responsive columns */
+input[type=range]{width:100%;accent-color:var(--leaf)} /* sliders */
+.row{display:grid;grid-template-columns:100px 1fr 60px;gap:8px;align-items:center;margin:4px 0;text-transform:capitalize} /* chart line */
+.bar{height:14px;background:var(--leaf);border-radius:0 7px 7px 0} /* chart bar */
+select{font:inherit;padding:6px}                  /* dropdown */
