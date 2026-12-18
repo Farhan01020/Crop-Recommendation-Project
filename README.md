@@ -1,6 +1,6 @@
 # Khet: Crop Recommender
 
-A Data Science project. A Gaussian Naive Bayes model, written from scratch in JavaScript,
+A Project that uses A Gaussian Naive Bayes model, written from scratch in JavaScript,
 recommends a crop from soil nutrients (N, P, K), temperature, humidity, pH and rainfall.
 
 - Dataset: Crop Recommendation Dataset (Kaggle), 2,200 rows, 22 crops
